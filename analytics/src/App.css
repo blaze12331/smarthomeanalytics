@@ -1,0 +1,21 @@
+#root {
+	min-height: 100vh;
+	margin: 0;
+	padding: 0;
+}
+
+/* Pulse animation for real-time indicator */
+@keyframes pulse {
+	0% {
+		opacity: 1;
+		transform: scale(1);
+	}
+	50% {
+		opacity: 0.5;
+		transform: scale(1.1);
+	}
+	100% {
+		opacity: 1;
+		transform: scale(1);
+	}
+}
